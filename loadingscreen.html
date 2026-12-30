@@ -127,6 +127,18 @@
         }
       }, 1000);
     })();
+
+
+  const setLang = () => {
+    const html = document.documentElement;
+    if (!html) return;
+    html.setAttribute('translate', 'no');
+    html.classList.add('notranslate');
+    // Ajusta al idioma que coincida con tu locale/perfil (p. ej. 'es' o 'en')
+    html.setAttribute('lang', 'es');
+  };
+  setLang();
+  document.addEventListener('DOMContentLoaded', setLang, { once: true });
   </script>
 
 </body>
